@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/Bush2021/edge_installer/releases>
 
 最后检测更新时间
-2026-12-14 18:56:55 (UTC-5)
+2026-12-15 12:44:44 (UTC-5)
 
 ## 注意
 * Microsoft 直链会过期，请及时保存。
@@ -110,23 +110,23 @@
 **下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797619475&P2=404&P3=2&P4=izx5EMM6Om82cD7ckhV1p7px1nNYEWxWOqw7mE9gfZC6lp1LSg8up8h9nNhocdUyfjHXErEMlMPi5UDpT1YLPw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/34ca2fd6-f3c9-46e4-b47e-e95163decdbd?P1=1797619475&P2=404&P3=2&P4=izx5EMM6Om82cD7ckhV1p7px1nNYEWxWOqw7mE9gfZC6lp1LSg8up8h9nNhocdUyfjHXErEMlMPi5UDpT1YLPw%3d%3d)  
 
 ## canary x86
-**最新版本**：161.0.4459.0  
-**文件大小**：234.48 MB  
-**文件名**：MicrosoftEdge_X86_161.0.4459.0.exe  
-**校验值（Sha256）**：dee450bf8fc6167cbc85a12386309870e3be2c27c31b49eadb4b9ae6a2ed4392  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/a2c6a66e-af6c-42be-ab5d-76c0775cbbcb?P1=1797674255&P2=404&P3=2&P4=CIhlK%2bENB1Ykqm9%2fvb4zO00H7EmfMcsKsCLAkeSd64%2b7DV%2fFTQhM9EWF2HtthUuFdLL%2fxasS6xCmnuCZZPmsFA%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/a2c6a66e-af6c-42be-ab5d-76c0775cbbcb?P1=1797674255&P2=404&P3=2&P4=CIhlK%2bENB1Ykqm9%2fvb4zO00H7EmfMcsKsCLAkeSd64%2b7DV%2fFTQhM9EWF2HtthUuFdLL%2fxasS6xCmnuCZZPmsFA%3d%3d)  
+**最新版本**：161.0.4466.0  
+**文件大小**：236.08 MB  
+**文件名**：MicrosoftEdge_X86_161.0.4466.0.exe  
+**校验值（Sha256）**：43d693a399b9e77a3f5ca0461c359e958cc46f1c73d6837877d8eeb68957edfd  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/690e7ec2-27a8-45fd-86f0-80b894cedab8?P1=1797961484&P2=404&P3=2&P4=cjKtGPWDMZW3%2b%2fBsKa7uyuOt5vPu%2b%2b3jQ%2fB1UBT%2bWS3MAdNSLpQuWaiLl4feNcONkYtM0g6vds8vnlFxDp7Y5Q%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/690e7ec2-27a8-45fd-86f0-80b894cedab8?P1=1797961484&P2=404&P3=2&P4=cjKtGPWDMZW3%2b%2fBsKa7uyuOt5vPu%2b%2b3jQ%2fB1UBT%2bWS3MAdNSLpQuWaiLl4feNcONkYtM0g6vds8vnlFxDp7Y5Q%3d%3d)  
 
 ## canary x64
-**最新版本**：161.0.4465.0  
-**文件大小**：276.79 MB  
-**文件名**：MicrosoftEdge_X64_161.0.4465.0.exe  
-**校验值（Sha256）**：9750e8043fa7dcd1d7491ad670800d427046dd28c0a97107608b63be25f72efc  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1797897415&P2=404&P3=2&P4=bH2g3WqRWPrvIH5fAt3OTSa0hnZVvvZG7zCoycbJuI%2fD68UI8RuZ12Z0t7vO%2fcxIDwciko0NjnCU8pO7xTlzXQ%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7ce0cbe2-1052-4809-9ce3-f6f71f34c451?P1=1797897415&P2=404&P3=2&P4=bH2g3WqRWPrvIH5fAt3OTSa0hnZVvvZG7zCoycbJuI%2fD68UI8RuZ12Z0t7vO%2fcxIDwciko0NjnCU8pO7xTlzXQ%3d%3d)  
+**最新版本**：161.0.4466.0  
+**文件大小**：277.59 MB  
+**文件名**：MicrosoftEdge_X64_161.0.4466.0.exe  
+**校验值（Sha256）**：4f93511456d45ef69a82f1b06751072508094ed6f1f7aae50038444d6f569096  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/4abd1864-1eeb-4411-9872-8d57f03569c5?P1=1797961484&P2=404&P3=2&P4=EOj7DRuBv9oZXSDmGjrT7CFh%2bjeT3kf8KGUo2RlKxoURYTs4A6mHtK6OL9cGaCNzsfT1kWTwVo%2bx1EIBRC4IZw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/4abd1864-1eeb-4411-9872-8d57f03569c5?P1=1797961484&P2=404&P3=2&P4=EOj7DRuBv9oZXSDmGjrT7CFh%2bjeT3kf8KGUo2RlKxoURYTs4A6mHtK6OL9cGaCNzsfT1kWTwVo%2bx1EIBRC4IZw%3d%3d)  
 
 ## canary ARM64
-**最新版本**：161.0.4465.0  
-**文件大小**：263.51 MB  
-**文件名**：MicrosoftEdge_ARM64_161.0.4465.0.exe  
-**校验值（Sha256）**：207976a9839a6b4f7d5439efe2228494cc15027c87cd103d05f9dd1f8d3ce6b1  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1797897416&P2=404&P3=2&P4=XL0XJpC%2bUTcNwPer%2bxXIQdSQS%2fzCbHxHvyYvBNIObA8BwPkhzHZ9zIAW378LCiIhp%2b5k7lBdl6Qav1hpeMIwwg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/0c397f53-c59b-4d40-a2e8-d4f13fdde4c9?P1=1797897416&P2=404&P3=2&P4=XL0XJpC%2bUTcNwPer%2bxXIQdSQS%2fzCbHxHvyYvBNIObA8BwPkhzHZ9zIAW378LCiIhp%2b5k7lBdl6Qav1hpeMIwwg%3d%3d)  
+**最新版本**：161.0.4466.0  
+**文件大小**：263.8 MB  
+**文件名**：MicrosoftEdge_ARM64_161.0.4466.0.exe  
+**校验值（Sha256）**：1099454b6d5d3fd14359d5d0426aca19c446dce87bbc686a5060bb0f581343ec  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/492a511e-f68d-4823-9512-e152a73dd77b?P1=1797961485&P2=404&P3=2&P4=f0UESyz%2b%2b4CpQxqghxxvzJRW0%2fcT%2b3eLgN09xB5gBVeJefCUrNjbJCQNmXNJbUuT3qqUBMHf5z%2fUD0%2f7lblfQA%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/492a511e-f68d-4823-9512-e152a73dd77b?P1=1797961485&P2=404&P3=2&P4=f0UESyz%2b%2b4CpQxqghxxvzJRW0%2fcT%2b3eLgN09xB5gBVeJefCUrNjbJCQNmXNJbUuT3qqUBMHf5z%2fUD0%2f7lblfQA%3d%3d)  
 
