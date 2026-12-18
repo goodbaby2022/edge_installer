@@ -96,20 +96,20 @@
         "version": "161.0.4465.0"
     },
     "msedge-canary-win-x86": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_X86_162.0.4471.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/8ef48177-22bb-4f36-8c9a-1d2980cb373d?P1=1798167143&P2=404&P3=2&P4=RmlZLjd0uW4KtjcRoggxPMgB%2bWPLIS5%2bg8Qz1T8mRj5XGPnHC0ZjnHlw5r03h3AcrINcQJJO79sZVicyFzqXRA%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 248365920,
-        "Sha1": "+lXKZ8o/DgPuO3eyxXXxHnRk/Nc=",
-        "Sha256": "360d165cd0d91c7065238ab2a867f4e3b3f1ef51c0a7c07110d58251d40b0625",
-        "version": "162.0.4471.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_X86_162.0.4473.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/7cc0d166-ae78-46e8-91d3-84bf20de124b?P1=1798243049&P2=404&P3=2&P4=UbVfy%2bBRJ2CBsrvIdEUdzyJRSkgQVI01sJqfF28L%2bv6b0H08redra3V3jLrCPJSjLcQyhrT07EaVXaH1Yk3wWg%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 248650120,
+        "Sha1": "Hf2DlF6DxIAYGDJrvEmOA3jpjrk=",
+        "Sha256": "b5eca46b5b8c7033f16d2a8ab9ca44ac06e42b75467de95e047cc9301e5f4eb2",
+        "version": "162.0.4473.0"
     },
     "msedge-canary-win-x64": {
-        "\u6587\u4ef6\u540d": "MicrosoftEdge_X64_162.0.4471.0.exe",
-        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/fca8f60b-bb6b-401f-9d21-3b02f94606e2?P1=1798167144&P2=404&P3=2&P4=RN7GHOjfVtpsORtzF8RlWmOtBlXrc7DBWYNl1NWeMieQv4su3SY5WpcetI%2foifE7uKQE3VUuXSDA9K9VEOISiw%3d%3d",
-        "\u5b57\u8282\u5927\u5c0f": 292375392,
-        "Sha1": "EC3T6rGVbuWtc+G35Tg4GW6K6BY=",
-        "Sha256": "62fa67a2f8bf4ea0ab7c0157ef174a7bb69c376222ab69400f6d0798b763b16f",
-        "version": "162.0.4471.0"
+        "\u6587\u4ef6\u540d": "MicrosoftEdge_X64_162.0.4473.0.exe",
+        "\u4e0b\u8f7d\u94fe\u63a5": "https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6662a878-6b01-4bdc-9ec7-73fab93c544e?P1=1798243049&P2=404&P3=2&P4=Zn0%2fvkUCi0CH3LClFYKdK6rR0u%2f3gi2Qp5txhDzpEUlTRj%2fcnrFLtM%2fi0L73AJcPUNFyE%2fkPAmGQjNVRReTrAg%3d%3d",
+        "\u5b57\u8282\u5927\u5c0f": 292726152,
+        "Sha1": "tcx+Z1rpZXi3GW4nM/5tfRr8EYQ=",
+        "Sha256": "f51285771640f57aefbf25d0a57db4e0138bdcb21e0a688a7ae91adf3aa8c80d",
+        "version": "162.0.4473.0"
     },
     "msedge-canary-win-ARM64": {
         "\u6587\u4ef6\u540d": "MicrosoftEdge_ARM64_162.0.4471.0.exe",
