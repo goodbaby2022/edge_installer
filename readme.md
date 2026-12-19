@@ -2,7 +2,7 @@
 稳定版存档：<https://github.com/Bush2021/edge_installer/releases>
 
 最后检测更新时间
-2026-12-18 18:57:29 (UTC-5)
+2026-12-18 22:25:36 (UTC-5)
 
 ## 注意
 * Microsoft 直链会过期，请及时保存。
@@ -124,9 +124,9 @@
 **下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6662a878-6b01-4bdc-9ec7-73fab93c544e?P1=1798243049&P2=404&P3=2&P4=Zn0%2fvkUCi0CH3LClFYKdK6rR0u%2f3gi2Qp5txhDzpEUlTRj%2fcnrFLtM%2fi0L73AJcPUNFyE%2fkPAmGQjNVRReTrAg%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6662a878-6b01-4bdc-9ec7-73fab93c544e?P1=1798243049&P2=404&P3=2&P4=Zn0%2fvkUCi0CH3LClFYKdK6rR0u%2f3gi2Qp5txhDzpEUlTRj%2fcnrFLtM%2fi0L73AJcPUNFyE%2fkPAmGQjNVRReTrAg%3d%3d)  
 
 ## canary ARM64
-**最新版本**：162.0.4471.0  
-**文件大小**：265.95 MB  
-**文件名**：MicrosoftEdge_ARM64_162.0.4471.0.exe  
-**校验值（Sha256）**：757725c75314344a216bf1ce059ee06824895b1b2d846d841188be9ec9abc888  
-**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3d8b05f9-e9bf-413c-bc8b-4111c6840f4a?P1=1798167145&P2=404&P3=2&P4=dOI46QfOsTT3ih3OWPS%2fbFahHGv3Qro4SBpxOQ5oOfWa3ClxBxwAPrUxZRPXT9KA3a91sTvDqWDPxMDSlqPElQ%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/3d8b05f9-e9bf-413c-bc8b-4111c6840f4a?P1=1798167145&P2=404&P3=2&P4=dOI46QfOsTT3ih3OWPS%2fbFahHGv3Qro4SBpxOQ5oOfWa3ClxBxwAPrUxZRPXT9KA3a91sTvDqWDPxMDSlqPElQ%3d%3d)  
+**最新版本**：162.0.4473.0  
+**文件大小**：265.63 MB  
+**文件名**：MicrosoftEdge_ARM64_162.0.4473.0.exe  
+**校验值（Sha256）**：48aac24a6b21b66df86b928e8205d45d44395ae3b5065ea45e5045afb51542d6  
+**下载链接**：[https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/10663b11-3722-4c7b-b003-0efe4598aaf9?P1=1798255536&P2=404&P3=2&P4=j1sLs7yUVIE29BmRkexzjCb5WoSe42Erg9NEDxzRFwhJBzgz%2b%2b0dKo%2bI%2bzEiVI10%2f9ZfZ2ji4U%2fs%2bJ9C6vNpmw%3d%3d](https://msedge.sb.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/10663b11-3722-4c7b-b003-0efe4598aaf9?P1=1798255536&P2=404&P3=2&P4=j1sLs7yUVIE29BmRkexzjCb5WoSe42Erg9NEDxzRFwhJBzgz%2b%2b0dKo%2bI%2bzEiVI10%2f9ZfZ2ji4U%2fs%2bJ9C6vNpmw%3d%3d)  
 
